@@ -58,8 +58,8 @@ BITS Pilani, Work Integrated Learning Programme (WILP)
 
 - **Portfolio:** [Visit My Portfolio](https://your-portfolio-domain.com)
 - **GitHub:** [github.com/AmeerRiyaz](https://github.com/AmeerRiyaz)
-- **LinkedIn:** [Connect with me](https://www.linkedin.com/)
-- **Email:** your-email@example.com
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/ameer-riyaz/)
+- **Email:** ameerriyaz25@gmail.com
 
 ---
 
