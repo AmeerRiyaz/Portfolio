@@ -86,9 +86,3 @@ npx wrangler pages deploy dist --project-name <project-name>
 ## Tech stack
 
 React 18, TypeScript, Vite, Tailwind CSS 3, Framer Motion, Lucide React.
-=======
-# Portfolio
->>>>>>> 3188be2587b010dd2a9671dabf8bf3ac7b472f8d
-=======
-# Portfolio
->>>>>>> 3188be2587b010dd2a9671dabf8bf3ac7b472f8d
