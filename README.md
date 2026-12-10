@@ -1,88 +1,66 @@
-# Shaik Ameer Riyaz | Portfolio
+# Shaik Ameer Riyaz
 
-A dark, responsive personal portfolio built with React, TypeScript, Vite, Tailwind CSS, Framer Motion and Lucide React. It is a static site, ready for free hosting on Cloudflare Pages.
+### Senior Project Engineer | DevOps | Cloud Infrastructure | Backend Engineering
 
-## Project structure
+Welcome to my personal portfolio! I'm a Senior Project Engineer at **C-DAC (Centre for Development of Advanced Computing), Hyderabad**, with 5+ years of experience in software engineering, distributed systems, blockchain technologies, cloud infrastructure, and backend development.
 
-```
-src/
-  components/      Navbar, Hero, About, Skills, Experience, Projects,
-                   Education, Certifications, Publications, Contact, Footer
-    ui/            Shared Section and Reveal components
-  data/            All content lives here (profile, skills, experience,
-                   projects, certifications, publications)
-  hooks/           useActiveSection (navbar highlighting)
-  styles/          Tailwind entry and global styles
-  App.tsx
-  main.tsx
-public/
-  resume.pdf       Resume served by the Download Resume buttons
-  favicon.svg
-  robots.txt
-```
+I enjoy designing and building scalable applications, automating infrastructure, exploring emerging technologies, and solving real-world engineering problems.
 
-To change any text, link or skill, edit the matching file in `src/data/`. No component code needs to change.
+## About Me
 
-## Local setup
+- **Current Role:** Senior Project Engineer at C-DAC, Hyderabad.
+- **Experience:** 5+ years in software engineering and technology development.
+- **Education:** M.Tech in Software Engineering, BITS Pilani (WILP).
+- **Focus Areas:** DevOps, Cloud Infrastructure, Backend Engineering, Kubernetes, and Distributed Systems.
+- **Interests:** Infrastructure automation, CI/CD, container orchestration, blockchain, and system architecture.
 
-Requirements: Node.js 18 or newer and npm.
+## Technical Expertise
 
-```bash
-npm install
-npm run dev
-```
+| Category | Technologies |
+|---|---|
+| Cloud | AWS, EC2, EKS, ECS, Lambda, S3, IAM, VPC |
+| DevOps & IaC | Terraform, Ansible, Docker, Kubernetes, Helm |
+| CI/CD & GitOps | GitHub Actions, GitLab CI, Jenkins, ArgoCD |
+| Backend | Python, FastAPI, Node.js, Express.js |
+| Databases & Messaging | PostgreSQL, MongoDB, Redis, Kafka |
+| Monitoring | Prometheus, Grafana |
+| Blockchain | Hyperledger Fabric, Hyperledger Besu |
+| Programming | Python, TypeScript, JavaScript |
 
-The dev server runs at http://localhost:5173.
+## Professional Experience
 
-## Build
+**Senior Project Engineer | C-DAC, Hyderabad**  
+October 2026 – Present
 
-```bash
-npm run build     # type-checks, then builds to dist/
-npm run preview   # serves the production build locally
-```
+**Project Engineer | C-DAC, Hyderabad**  
+July 2021 – October 2026
 
-## Replace the resume
+Working across software engineering, distributed applications, blockchain platforms, and infrastructure-related initiatives.
 
-`public/resume.pdf` is what both Download Resume buttons serve. Replace it with your own resume, keeping the file name `resume.pdf`. The suggested download name is set in `src/data/profile.ts` (`resumeFileName`).
+## Certifications
 
-## Add public project links
+- Certified Kubernetes Application Developer (CKAD)
+- Hyperledger Fabric Certified Practitioner
+- Hyperledger Besu Certified Professional
 
-Case studies are private by default because they come from government and enterprise work. If you later publish a repository or demo, set `repoUrl` on that project in `src/data/projects.ts` and a "View repository" button replaces the confidentiality note.
+## Featured Projects
 
-## GitHub setup
+Explore my portfolio to learn about my work, technical implementations, and engineering projects.
 
-```bash
-git init
-git add .
-git commit -m "Initial portfolio"
-git branch -M main
-git remote add origin https://github.com/AmeerRiyaz/<repo-name>.git
-git push -u origin main
-```
+Some projects involve government and enterprise environments, so detailed implementation and source code may not be publicly available.
 
-Create the empty `<repo-name>` repository on GitHub first.
+## Education
 
-## Deploy to Cloudflare Pages
+**M.Tech – Software Engineering**  
+BITS Pilani, Work Integrated Learning Programme (WILP)
 
-1. Sign in to the Cloudflare dashboard and open **Workers & Pages**.
-2. Choose **Create application**, then the **Pages** tab, then **Connect to Git**.
-3. Authorize GitHub and select your portfolio repository.
-4. Use these build settings:
-   - **Framework preset:** Vite
-   - **Build command:** `npm run build`
-   - **Build output directory:** `dist`
-   - **Environment variable (optional):** `NODE_VERSION` = `20`
-5. Select **Save and Deploy**. Every push to `main` redeploys automatically.
+## Connect With Me
 
-Your site is published at `https://<project-name>.pages.dev`. You can add a custom domain later under the project's **Custom domains** tab.
+- **Portfolio:** [Visit My Portfolio](https://your-portfolio-domain.com)
+- **GitHub:** [github.com/AmeerRiyaz](https://github.com/AmeerRiyaz)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/)
+- **Email:** your-email@example.com
 
-### Direct upload alternative
+---
 
-```bash
-npm run build
-npx wrangler pages deploy dist --project-name <project-name>
-```
-
-## Tech stack
-
-React 18, TypeScript, Vite, Tailwind CSS 3, Framer Motion, Lucide React.
+*Building, learning, and engineering solutions one project at a time.*
