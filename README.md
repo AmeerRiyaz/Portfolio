@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Shaik Ameer Riyaz | Portfolio
 
 A dark, responsive personal portfolio built with React, TypeScript, Vite, Tailwind CSS, Framer Motion and Lucide React. It is a static site, ready for free hosting on Cloudflare Pages.
@@ -87,6 +86,9 @@ npx wrangler pages deploy dist --project-name <project-name>
 ## Tech stack
 
 React 18, TypeScript, Vite, Tailwind CSS 3, Framer Motion, Lucide React.
+=======
+# Portfolio
+>>>>>>> 3188be2587b010dd2a9671dabf8bf3ac7b472f8d
 =======
 # Portfolio
 >>>>>>> 3188be2587b010dd2a9671dabf8bf3ac7b472f8d
