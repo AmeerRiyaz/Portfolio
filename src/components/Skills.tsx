@@ -13,7 +13,6 @@ export function Skills() {
       id="skills"
       eyebrow="Technical skills"
       title="A platform engineer's toolkit"
-      description="Select a category to see the technologies I work with. Cloud, DevOps and platform engineering come first; blockchain is an additional specialization."
     >
       <div className="grid gap-6 lg:grid-cols-[320px_1fr]">
         <div

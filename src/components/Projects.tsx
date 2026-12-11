@@ -154,7 +154,6 @@ export function Projects() {
       id="work"
       eyebrow="Featured engineering work"
       title="Engineering case studies"
-      description="Four areas of delivery drawn from my work at C-DAC. Client and project names stay confidential, so each case study focuses on the engineering approach."
     >
       <div className="mb-6 flex flex-wrap gap-2" role="group" aria-label="Filter projects by area">
         {filters.map((item) => (
